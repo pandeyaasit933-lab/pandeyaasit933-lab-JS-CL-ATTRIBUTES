@@ -12,12 +12,12 @@ button.onclick = setImageSrc;
  */
 function setImageSrc() {
     // Write your code here...
-    function setImageSrc() {
+   
         image.src = input.value;
     }
     
     
-}
+
 
 
 /**
